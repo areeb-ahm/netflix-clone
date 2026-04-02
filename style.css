@@ -1,0 +1,406 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url(assets/images/bg.jpg);
+    height: 100vh;
+}
+
+.main nav {
+    position: absolute;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1224px;
+    height: 80px;
+    margin-left: 150px;
+}
+
+.main nav img {
+    height: 46px;
+}
+
+.main nav button {
+    background-color: red;
+    border: 2px solid red;
+    color: white;
+    border-radius: 5px;
+    padding: 7px 10px;
+    font-weight: 700;
+}
+
+.main nav button:hover {
+    cursor: pointer;
+    background-color: rgb(200, 0, 0);
+    border: 2px solid rgb(200, 0, 0);
+}
+
+.main .box {
+    background-color: rgba(0, 0, 0, 0.731);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 33px;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.main .box .main-text {
+    font-size: 50px;
+    font-weight: 1000;
+}
+
+.main .box .sec-text {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.main .box .th-text {
+    font-size: 17px;
+}
+
+.main .box .buttons input {
+    background-color: rgba(14, 13, 13, 0.445);
+    border: 1px solid white;
+    border-radius: 3px;
+    color: rgb(255, 255, 255);
+    width: 332px;
+    height: 50px;
+    font-weight: 600;
+    padding-left: 14px;
+}
+
+.main .box .buttons button {
+    background-color: red;
+    border: none;
+    color: white;
+    width: 146px;
+    height: 47px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 3px;
+}
+
+.main .box .buttons button:hover {
+    cursor: pointer;
+    background-color: rgb(200, 0, 0);
+    border: 2px solid rgb(200, 0, 0);
+}
+
+.sptr {
+    width: 1521px;
+    background-color: grey;
+    height: 3px;
+}
+
+.trending {
+    color: white;
+    padding: 42px;
+    font-weight: 500;
+    max-width: 80vw;
+    margin: auto;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.box2 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 80vw;
+    margin: auto;
+    gap: 148px;
+}
+
+.box2 div img {
+    border-radius: 7px;
+}
+
+.box3 {
+    display: flex;
+    justify-content: space-around;
+    max-width: 80vw;
+    margin: auto;
+    gap: 33px;
+}
+
+.box3 div {
+    width: 235px;
+    height: 255px;
+    border-radius: 18px;
+    color: white;
+    border: none;
+    padding: 27px;
+    background-color: #1e1528;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.box3 h3 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+}
+
+.faq {
+    color: white;
+    padding: 42px;
+    font-weight: 500;
+    max-width: 80vw;
+    margin: auto;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.ques {
+    max-width: 77vw;
+    margin: auto;
+    height: 27px;
+    background-color: #2d2d2d;
+    border: 6px solid black;
+    color: white;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    padding: 25px;
+    font-size: 24px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.ques:hover {
+    background-color: rgb(64, 64, 64);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.box4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    gap: 15px;
+}
+
+.box4 .th-text {
+    font-size: 17px;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.box4 .buttons input {
+    background-color: rgba(14, 13, 13, 0.445);
+    border: 1px solid white;
+    border-radius: 3px;
+    color: rgb(255, 255, 255);
+    width: 553px;
+    height: 50px;
+    font-weight: 600;
+    padding-left: 14px;
+}
+
+.box4 .buttons button {
+    background-color: red;
+    border: none;
+    color: white;
+    width: 146px;
+    height: 47px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 3px;
+}
+
+.box4 .buttons button:hover {
+    cursor: pointer;
+    background-color: rgb(200, 0, 0);
+    border: 2px solid rgb(200, 0, 0);
+}
+
+.qc {
+    max-width: 1243.91px;
+    margin: auto;
+    padding: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.qc a {
+    color: grey;
+}
+
+.lst-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    height: 210px;
+    max-width: 1243.91px;
+    margin: auto;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.lst-box a {
+    color: grey;
+}
+
+.lang-btn {
+    padding-left: 134px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.lang-btn select {
+    width: 110px;
+    height: 30px;
+    background-color: black;
+    border: 2px solid white;
+    border-radius: 3px;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    text-align: center;
+}
+
+.np {
+    padding-left: 134px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: grey;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 300;
+}
+
+.lst {
+    padding-left: 134px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: grey;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.lst a {
+    color: blue;
+}
+
+@media (max-width: 1200px) {
+    .main nav {
+        width: 90%;
+        margin-left: 5%;
+    }
+    .sptr {
+        width: 100%;
+    }
+}
+
+@media (max-width: 992px) {
+    .main .box .main-text {
+        font-size: 40px;
+    }
+    .main .box .sec-text {
+        font-size: 18px;
+    }
+    .box2 {
+        gap: 60px;
+    }
+    .box3 {
+        gap: 20px;
+    }
+    .box3 div {
+        width: 200px;
+        height: 230px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+        gap: 15px;
+    }
+    .main .box .main-text {
+        font-size: 32px;
+        text-align: center;
+    }
+    .main .box .sec-text {
+        font-size: 16px;
+        text-align: center;
+    }
+    .main .box .th-text {
+        font-size: 15px;
+        text-align: center;
+    }
+    .main .box .buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .main .box .buttons input {
+        width: 280px;
+    }
+    .box2 {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .box3 {
+        flex-direction: column;
+        align-items: center;
+    }
+    .box3 div {
+        width: 80%;
+        max-width: 300px;
+        height: auto;
+    }
+    .ques {
+        font-size: 20px;
+        padding: 20px;
+    }
+    .box4 .buttons input {
+        width: 280px;
+    }
+    .lst-box {
+        grid-template-columns: repeat(2, 1fr);
+        height: auto;
+        gap: 15px;
+        padding: 20px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .main .box .main-text {
+        font-size: 26px;
+    }
+    .main nav img {
+        height: 35px;
+    }
+    .trending {
+        font-size: 24px;
+        padding: 30px 15px;
+    }
+    .faq {
+        font-size: 24px;
+        padding: 30px 15px;
+    }
+    .box4 {
+        padding: 30px 15px;
+    }
+    .lang-btn {
+        padding-left: 15px;
+    }
+    .np {
+        padding-left: 15px;
+    }
+    .lst {
+        padding-left: 15px;
+    }
+    .qc {
+        padding: 30px 15px;
+    }
+}
